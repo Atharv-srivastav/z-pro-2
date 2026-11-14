@@ -232,8 +232,8 @@ Follow these steps to connect your contact form to a live Google Sheet:
 
 ### Step 3: Configure Administrator Credentials
 By default, the script uses:
-- **Admin Username / Email**: `atharvsrivastava8197@gmail.com`
-- **Admin Password**: `Admin@123456`
+- **Admin Username / Email**: `XYZ1@gmail.com`
+- **Admin Password**: `Admin69565@`
 
 To set custom private credentials:
 1. In the Apps Script editor, click **Project Settings** (gear icon) on the left sidebar.
